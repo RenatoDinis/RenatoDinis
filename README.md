@@ -183,7 +183,7 @@
 ------------
 <p align="center">
   This <i>README</i> auto-updates <b>every 6 hours</b>. <br/>
-  Last refresh: Wednesday 2 December at 01:12 WET
+  Last refresh: Thursday 3 December at 06:13 WET
 </p>
 
 <p align="center">
