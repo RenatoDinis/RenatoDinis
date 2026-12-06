@@ -154,9 +154,9 @@
       <sub><b>Anthropic&#39;s New Design Tool Is Wild</b></sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://youtu.be/w_gp6fkWv2Y" target="_blank"><img src="https://i.ytimg.com/vi/w_gp6fkWv2Y/hqdefault.jpg" alt="Claude Opus 5: Half the Price of Fable 5, Sometimes Better" width="100%" /></a>
+      <a href="https://youtu.be/nkwSA6i19Pc" target="_blank"><img src="https://i.ytimg.com/vi/nkwSA6i19Pc/hqdefault.jpg" alt="How to Make AI Videos With Claude Code" width="100%" /></a>
       <br/>
-      <sub><b>Claude Opus 5: Half the Price of Fable 5, Sometimes Better</b></sub>
+      <sub><b>How to Make AI Videos With Claude Code</b></sub>
     </td>
   </tr>
 </table>
@@ -183,7 +183,7 @@
 ------------
 <p align="center">
   This <i>README</i> auto-updates <b>every 6 hours</b>. <br/>
-  Last refresh: Sunday 6 December at 15:15 WET
+  Last refresh: Sunday 6 December at 23:55 WET
 </p>
 
 <p align="center">
