@@ -139,6 +139,11 @@
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://youtu.be/uGcdhoI1dCY" target="_blank"><img src="https://i.ytimg.com/vi/uGcdhoI1dCY/hqdefault.jpg" alt="How To Run Claude Code Subagents Like A Team" width="100%" /></a>
+      <br/>
+      <sub><b>How To Run Claude Code Subagents Like A Team</b></sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://youtu.be/352ezzTMaQE" target="_blank"><img src="https://i.ytimg.com/vi/352ezzTMaQE/hqdefault.jpg" alt="How To Set Up Voicebox (Free Voice Cloning)" width="100%" /></a>
       <br/>
       <sub><b>How To Set Up Voicebox (Free Voice Cloning)</b></sub>
@@ -152,11 +157,6 @@
       <a href="https://youtu.be/_oiQwX4wwck" target="_blank"><img src="https://i.ytimg.com/vi/_oiQwX4wwck/hqdefault.jpg" alt="Anthropic&#39;s New Design Tool Is Wild" width="100%" /></a>
       <br/>
       <sub><b>Anthropic&#39;s New Design Tool Is Wild</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://youtu.be/w_gp6fkWv2Y" target="_blank"><img src="https://i.ytimg.com/vi/w_gp6fkWv2Y/hqdefault.jpg" alt="Claude Opus 5: Half the Price of Fable 5, Sometimes Better" width="100%" /></a>
-      <br/>
-      <sub><b>Claude Opus 5: Half the Price of Fable 5, Sometimes Better</b></sub>
     </td>
   </tr>
 </table>
@@ -183,7 +183,7 @@
 ------------
 <p align="center">
   This <i>README</i> auto-updates <b>every 6 hours</b>. <br/>
-  Last refresh: Saturday 19 December at 11:29 WET
+  Last refresh: Saturday 19 December at 16:30 WET
 </p>
 
 <p align="center">
