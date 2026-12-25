@@ -136,30 +136,11 @@
 </table>
 
 <h3 align="center">📺 Latest from YouTube</h3>
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://youtu.be/uGcdhoI1dCY" target="_blank"><img src="https://i.ytimg.com/vi/uGcdhoI1dCY/hqdefault.jpg" alt="How To Run Claude Code Subagents Like A Team" width="100%" /></a>
-      <br/>
-      <sub><b>How To Run Claude Code Subagents Like A Team</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://youtu.be/352ezzTMaQE" target="_blank"><img src="https://i.ytimg.com/vi/352ezzTMaQE/hqdefault.jpg" alt="How To Set Up Voicebox (Free Voice Cloning)" width="100%" /></a>
-      <br/>
-      <sub><b>How To Set Up Voicebox (Free Voice Cloning)</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://youtu.be/wsy5p0UK3j4" target="_blank"><img src="https://i.ytimg.com/vi/wsy5p0UK3j4/hqdefault.jpg" alt="How To Clone Your Voice Free On A Mac" width="100%" /></a>
-      <br/>
-      <sub><b>How To Clone Your Voice Free On A Mac</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://youtu.be/_oiQwX4wwck" target="_blank"><img src="https://i.ytimg.com/vi/_oiQwX4wwck/hqdefault.jpg" alt="Anthropic&#39;s New Design Tool Is Wild" width="100%" /></a>
-      <br/>
-      <sub><b>Anthropic&#39;s New Design Tool Is Wild</b></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.youtube.com/@RenatoDinisAI?sub_confirmation=1" target="_blank">
+    <img alt="Watch on YouTube" src="https://img.shields.io/badge/▶_Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+</p>
 
 <h3 align="center">✍️ Latest from the Atuals blog</h3>
 <p align="center">
@@ -183,7 +164,7 @@
 ------------
 <p align="center">
   This <i>README</i> auto-updates <b>every 6 hours</b>. <br/>
-  Last refresh: Thursday 24 December at 22:29 WET
+  Last refresh: Friday 25 December at 04:40 WET
 </p>
 
 <p align="center">
