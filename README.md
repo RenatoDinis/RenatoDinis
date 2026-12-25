@@ -163,9 +163,9 @@
 
 <h3 align="center">✍️ Latest from the Atuals blog</h3>
 <p align="center">
-  <a href="https://atuals.com/blog/five-claude-code-prompts-agency-site" target="_blank"><b>Five Claude Code Prompts That Build an Agency Site, And the Line That Keeps It Honest</b></a> · <sub>7 Sept 2026</sub><br/>
-  <a href="https://atuals.com/blog/how-to-clone-yourself-with-ai" target="_blank"><b>How to Clone Yourself With AI</b></a> · <sub>26 Jul 2026</sub><br/>
-  <a href="https://atuals.com/blog/how-to-give-your-ai-a-memory" target="_blank"><b>How to Give Your AI a Memory (Second Brain Setup)</b></a> · <sub>14 Jul 2026</sub><br/>
+  <a href="https://atuals.com/blog/five-claude-code-prompts-agency-site" target="_blank"><b>Five Claude Code Prompts That Build an Agency Site, And the Line That Keeps It Honest | Atuals</b></a> · <sub>7 Sept 2026</sub><br/>
+  <a href="https://atuals.com/blog/how-to-clone-yourself-with-ai" target="_blank"><b>How to Clone Yourself With AI | Atuals</b></a> · <sub>26 Jul 2026</sub><br/>
+  <a href="https://atuals.com/blog/how-to-give-your-ai-a-memory" target="_blank"><b>How to Give Your AI a Memory (Second Brain Setup) | Atuals</b></a> · <sub>14 Jul 2026</sub><br/>
   <sub><a href="https://atuals.com/blog" target="_blank">all posts →</a></sub>
 </p>
 
@@ -183,7 +183,7 @@
 ------------
 <p align="center">
   This <i>README</i> auto-updates <b>every 6 hours</b>. <br/>
-  Last refresh: Friday 25 December at 13:02 WET
+  Last refresh: Friday 25 December at 22:28 WET
 </p>
 
 <p align="center">
