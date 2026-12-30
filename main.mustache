@@ -4,12 +4,12 @@
 
 <h1 align="center">Hey, I'm Renato 👋</h1>
 
-<p align="center"><b>AI won't take your job. Someone who builds with AI will.</b></p>
+<p align="center"><b>You don't have to be a developer to be here.</b></p>
 
 <p align="center">
-  I teach people to <b>build with AI</b> on <a href="https://www.youtube.com/@RenatoDinisAI"><b>YouTube</b></a>,
-  run the <a href="https://atuals.com/community"><b>Build With AI Club</b></a>,
-  and build it for clients at <a href="https://atuals.com/"><b>Atuals</b></a>.
+  I make free videos about building with AI, on YouTube: <a href="https://www.youtube.com/@RenatoDinisAI"><b>@RenatoDinisAI</b></a>. In the long ones you set something up with me, like a memory for your AI or a copy of your own voice on your Mac. The Shorts are small tests, with a new one every day. In one, Claude read an 81-page PDF as plain text. It cost 64% less, but Claude could no longer read the charts.
+  <br/><br/>
+  I also run <a href="https://atuals.com/"><b>Atuals</b></a>, where I build AI agents for businesses with Claude, n8n, Python and TypeScript.
   <br/>
   <img src="https://cdn-icons-png.flaticon.com/512/8463/8463351.png" width="13"/> based in <b>Coimbra, Portugal</b> &nbsp;·&nbsp;
   <img src="https://cdn-icons-png.flaticon.com/512/8463/8463273.png" width="13"/> born in <b>Luxembourg</b>
@@ -34,7 +34,7 @@
   <a href="https://www.linkedin.com/in/renato-dinis/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/renato.dinis7/" target="_blank">
+  <a href="https://www.instagram.com/renatodinisai/" target="_blank">
     <img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.upwork.com/services/consultation/development-it-renato-2001973944666838387?ref=project_share" target="_blank">
@@ -44,11 +44,9 @@
 
 <h3 align="center">🏫 Build With AI Club</h3>
 <p align="center">
-  My community for getting ahead of AI - from zero to your <b>first paid build</b>.
+  For people who have never built anything. We start with your own website. You say what it should look like, Claude Code writes the code, and you put it online. When you're stuck, you ask me.
   <br/>
-  You build first. Your website is live by Chapter 2. Then you learn to get paid for what you make.
-  <br/>
-  Courses, live builds, and help from me when you're stuck. Try it free for 7 days.
+  Try it free for 7 days. Then it's $9 a month, and you can cancel anytime.
   <br/><br/>
   <a href="https://atuals.com/community" target="_blank">
     <img alt="Try the Build With AI Club free for 7 days" src="https://img.shields.io/badge/🏫_Try_the_Club_free_for_7_days-C15F3C?style=for-the-badge" />
