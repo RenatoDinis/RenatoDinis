@@ -137,6 +137,11 @@
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://youtu.be/7OQsPkDOhII" target="_blank"><img src="https://i.ytimg.com/vi/7OQsPkDOhII/hqdefault.jpg" alt="How To Make Shorts With Claude Code: 6 Prompts" width="100%" /></a>
+      <br/>
+      <sub><b>How To Make Shorts With Claude Code: 6 Prompts</b></sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://youtu.be/uGcdhoI1dCY" target="_blank"><img src="https://i.ytimg.com/vi/uGcdhoI1dCY/hqdefault.jpg" alt="How To Run Claude Code Subagents Like A Team" width="100%" /></a>
       <br/>
       <sub><b>How To Run Claude Code Subagents Like A Team</b></sub>
@@ -150,11 +155,6 @@
       <a href="https://youtu.be/wsy5p0UK3j4" target="_blank"><img src="https://i.ytimg.com/vi/wsy5p0UK3j4/hqdefault.jpg" alt="How To Clone Your Voice Free On A Mac" width="100%" /></a>
       <br/>
       <sub><b>How To Clone Your Voice Free On A Mac</b></sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://youtu.be/_oiQwX4wwck" target="_blank"><img src="https://i.ytimg.com/vi/_oiQwX4wwck/hqdefault.jpg" alt="Anthropic&#39;s New Design Tool Is Wild" width="100%" /></a>
-      <br/>
-      <sub><b>Anthropic&#39;s New Design Tool Is Wild</b></sub>
     </td>
   </tr>
 </table>
@@ -181,7 +181,7 @@
 ------------
 <p align="center">
   This <i>README</i> auto-updates <b>every 6 hours</b>. <br/>
-  Last refresh: Friday 1 January at 05:23 WET
+  Last refresh: Friday 1 January at 14:29 WET
 </p>
 
 <p align="center">
